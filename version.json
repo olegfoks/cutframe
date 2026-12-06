@@ -1,6 +1,6 @@
 {
-  "version": "0.85",
-  "url": "",
-  "sha256": "",
-  "notes": "Pirmoji versija"
+  "version": "0.86",
+  "url": "https://github.com/olegfoks/cutframe/releases/download/v0.86/CutFrame.exe",
+  "sha256": "c6321b0e17256a3568500d07dfe8510df5593d2ee35939efe57ed1e52625ba61",
+  "notes": "Dizaino fasadai viena freza: rifliavimas, rombai, eglutė, įstrižos linijos ir kt."
 }

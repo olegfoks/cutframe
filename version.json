@@ -1,6 +1,6 @@
 {
-  "version": "0.872",
+  "version": "0.873",
   "url": "https://raw.githubusercontent.com/olegfoks/cutframe/main/CutFrame.exe",
-  "sha256": "74193b4997e3765d5a27aabacd298720f57c675e66f85acf8895dfbd7be9422c",
-  "notes": "Klasikiniai fasadai: lenktos filingų formos (klasikinė, varpas, arka, išpjauti/įgaubti kampai, įgaubti šonai) ir ornamentai V freza (lelija, rozetė, garbanos, meandras)."
+  "sha256": "1d038e15ca858a2091ca5fcaab49ce9ad2dc6f5eef591fc2a6adde843e918696",
+  "notes": "Vorono ląstelės ir koriai: suapvalintos įdubos su dydžio perėjimu, ažūrinės pertvaros kiaurai, ląstelių kišenės."
 }

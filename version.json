@@ -1,6 +1,6 @@
 {
-  "version": "0.873",
+  "version": "0.874",
   "url": "https://raw.githubusercontent.com/olegfoks/cutframe/main/CutFrame.exe",
-  "sha256": "1d038e15ca858a2091ca5fcaab49ce9ad2dc6f5eef591fc2a6adde843e918696",
-  "notes": "Vorono ląstelės ir koriai: suapvalintos įdubos su dydžio perėjimu, ažūrinės pertvaros kiaurai, ląstelių kišenės."
+  "sha256": "031905d30c6a12b28afa57a676c73023ace16219bee7f27f175fc4bd6fe36b9d",
+  "notes": "Z nulis ant stalo / padėklo: gylis skaičiuojamas nuo detalės storio (Papildomai → Z nulis)."
 }
